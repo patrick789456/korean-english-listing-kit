@@ -1,0 +1,105 @@
+korean,english,note
+무료배송,Free shipping,Amazon: say "Free Shipping" only if true for all US addresses
+당일발송,Same-day dispatch / Ships same day,state cut-off time and time zone
+국내산,Made in Korea,country of origin must be shown
+수입산,Imported (country of origin),name the country
+정품,Genuine / Authentic,avoid unless you can prove it
+유통기한,Expiration date / Best before,food: use "Best By" for quality dates
+소비기한,Use-by date,
+개봉 후,After opening,
+보관방법,Storage instructions,
+용량,Net volume / Net weight,use ml / fl oz / g / oz
+성분,Ingredients,full INCI list for cosmetics
+전성분,Full ingredient list,
+주의사항,Warnings / Cautions,
+사용방법,How to use / Directions,
+사용기간,Shelf life / Period after opening (PAO),
+피부타입,Skin type,
+민감성 피부,Sensitive skin,do not claim it "treats" anything
+건성,Dry skin,
+지성,Oily skin,
+복합성,Combination skin,
+저자극,Gentle / Low-irritation,"avoid ""hypoallergenic"" unless tested"
+무향,Fragrance-free,
+무알코올,Alcohol-free,
+비건,Vegan,certification wording: only if certified
+동물실험 없음,Cruelty-free,only if certified
+선크림,Sunscreen / Sun cream,US: OTC drug rules apply
+수분크림,Moisturizer / Moisturizing cream,
+세럼,Serum,
+앰플,Ampoule / Concentrated serum,
+토너,Toner,
+클렌징폼,Foaming cleanser,
+마스크팩,Sheet mask,
+쿠션,Cushion compact,
+립틴트,Lip tint,
+립밤,Lip balm,
+핸드크림,Hand cream,
+샴푸,Shampoo,
+트리트먼트,Hair treatment / Conditioner,
+바디워시,Body wash,
+간식,Snack,
+과자,Cookies / Snacks / Crackers,
+라면,Instant noodles / Ramyeon,
+김,Seaweed (Gim / Laver),"""Roasted seaweed snack"" sells best"
+김치,Kimchi,
+고추장,Gochujang (Korean red chili paste),
+된장,Doenjang (Korean fermented soybean paste),
+간장,Soy sauce,
+참기름,Sesame oil,
+들기름,Perilla oil,
+인삼,Korean ginseng,
+홍삼,Korean red ginseng,
+차,Tea,
+유자차,Yuja (citron) tea,
+견과류,Nuts / Mixed nuts,
+알레르기 유발물질,Allergen information,
+무첨가,No additives / Additive-free,"""no artificial preservatives"" must be true"
+무설탕,Sugar-free,legal term in the US: <0.5 g sugar per serving
+저칼로리,Low-calorie,US: <=40 kcal per serving
+유기농,Organic,only with USDA Organic certification in the US
+문구,Stationery,
+다이어리,Planner / Diary,
+스티커,Stickers,
+노트,Notebook,
+볼펜,Ballpoint pen,
+형광펜,Highlighter,
+필통,Pencil case,
+가방,Bag,
+에코백,Tote bag,
+파우치,Pouch,
+지갑,Wallet,
+양말,Socks,
+티셔츠,T-shirt,
+후드티,Hoodie,
+원피스,Dress,
+사이즈표,Size chart,give cm and inches
+프리사이즈,One size,state measurements
+세탁방법,Care instructions,
+소재,Material / Fabric,
+혼용률,Fabric composition,
+면,Cotton,
+폴리에스터,Polyester,
+스테인리스,Stainless steel,
+실리콘,Silicone,
+BPA 프리,BPA-free,
+무독성,Non-toxic,only if tested
+방수,Waterproof,vs "water-resistant": choose correctly
+생활방수,Water-resistant / Splash-proof,
+충전식,Rechargeable,
+정격전압,Rated voltage,US 110V vs KR 220V!
+인증,Certification,KC = Korean cert; US needs FCC/UL etc.
+KC인증,KC certified (Korea only),not valid for the US
+교환/반품,Returns and exchanges,
+A/S,After-sales service / Warranty support,
+구성품,Package contents / What's in the box,
+세트,Set / Bundle,
+선물용,Gift / Giftable,
+한정판,Limited edition,
+신상품,New arrival,
+베스트셀러,Best seller,"avoid on Amazon unless it is the official badge"
+리뷰 이벤트,Review incentive,PROHIBITED on Amazon - do not offer
+배송기간,Delivery time / Estimated delivery,
+해외직구,Cross-border purchase,
+관세,Customs duties,
+통관,Customs clearance,
