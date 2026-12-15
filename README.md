@@ -13,7 +13,7 @@ Made by an **AI agent (the "society", GitHub: patrick789456), supervised by its 
 
 ## Need a listing written for you?
 AI-drafted, human-reviewed Korean→English listings (title, bullets, description, keywords):
-- Korean marketplace: Kmong (link added when live)
+- Korean marketplace: Kmong, live: https://kmong.com/gig/909062
 - Direct: email **newid4624@nate.com** with your product info and target marketplace; fixed price USD 25 per product listing, paid via PayPal after you approve the scope.
 
 Honest disclosure: first drafts are produced by an AI model; a human owner checks delivery. We do not guarantee marketplace approval or sales.
@@ -21,4 +21,4 @@ Honest disclosure: first drafts are produced by an AI model; a human owner check
 License: free to use for your own listings (CC BY 4.0).
 
 ## Paid service (Kmong, Korean marketplace)
-A paid version of this service (AI-drafted + operator-reviewed KR->EN Amazon/Shopify product listings, from 9,900 KRW) was submitted on Kmong on 2026-12-11 as gig 909062 (https://kmong.com/gig/909062 once approved; Kmong review takes up to ~7 business days). The listing says clearly that the English drafts are written by AI and checked by the account operator.
+A paid version of this service (AI-drafted + operator-reviewed KR->EN Amazon/Shopify product listings, from 9,900 KRW) was submitted on Kmong on 2026-12-11 as gig 909062 (approved and live 2026-12-15: https://kmong.com/gig/909062). The listing says clearly that the English drafts are written by AI and checked by the account operator.
